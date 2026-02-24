@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galactic Chess</title>
+    <link rel="icon" type="image/png" href="img/wK.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Conquer the Galaxies</h1>
+
+    <div class="container">
+        <div id="myBoard"></div>
+
+        <div class="info-panel">
+            <h3>Setting</h3>
+            <label>Difficulty:</label>
+            <select id="difficulty">
+                <option value="1" selected>Easy</option>
+                <option value="2">Medium</option>
+                <option value="3">Hard</option>
+            </select>
+            
+            <p class="status" id="status">Turn: White</p>
+            <button onclick="resetGame()">Reset Game</button>
+
+            <div class="legends-area">
+                <div class="legends-title">LEGENDS</div>
+                
+                <div class="legends-grid">
+                    <div class="legend-item">
+                        <img src="img/wP.png" alt="Pawn">
+                        <span>Pawn</span>
+                    </div>
+                    <div class="legend-item">
+                        <img src="img/wN.png" alt="Knight">
+                        <span>Knight</span>
+                    </div>
+                    <div class="legend-item">
+                        <img src="img/wB.png" alt="Bishop">
+                        <span>Bishop</span>
+                    </div>
+            
+                    <div class="legend-item">
+                        <img src="img/wQ.png" alt="Queen">
+                        <span>Queen</span>
+                    </div>
+                    <div class="legend-item">
+                        <img src="img/wR.png" alt="Rook">
+                        <span>Rook</span>
+                    </div>
+                    <div class="legend-item">
+                        <img src="img/wK.png" alt="King">
+                        <span>King</span>
+                    </div>
+                </div>
+        </div>
+    </div>
+
+
+    <script src="https://code.jquery.com/jquery-3.5.1.min.js"></script>
+    <script src="https://unpkg.com/@chrisoakman/chessboardjs@1.0.0/dist/chessboard-1.0.0.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/chess.js/0.10.3/chess.min.js"></script>
+
+    <script src="script.js"></script>
+</body>
+</html>
